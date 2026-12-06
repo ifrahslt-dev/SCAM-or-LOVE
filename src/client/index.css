@@ -1,0 +1,118 @@
+@import 'tailwindcss';
+@import '@fontsource/fredoka/500.css';
+@import '@fontsource/fredoka/600.css';
+@import '@fontsource/fredoka/700.css';
+@import '@fontsource/vt323/400.css';
+
+/* Theme: Candy Hearts × Y2K — pastel pink, lime, hard ink outlines. */
+@theme {
+  --color-bg: #ffd6e8;
+  --color-ink: #14102a;
+  --color-muted: #4a3a55;
+  --color-lime: #c8ff4d;
+  --color-pink: #ff8fb8;
+  --color-pink-soft: #ff9ec4;
+  --font-candy: 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --font-pixel: 'VT323', 'Courier New', monospace;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-candy);
+  font-weight: 500;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+/* Component classes live in the components layer so colour utilities (bg-lime, bg-pink…) can override them. */
+@layer components {
+  /* The Y2K box: thick ink outline + hard offset shadow. */
+  .box {
+    background: #ffffff;
+    border: 2px solid var(--color-ink);
+    border-radius: 10px;
+    box-shadow: 3px 3px 0 var(--color-ink);
+  }
+  .box-lg {
+    box-shadow: 4px 4px 0 var(--color-ink);
+  }
+  .press {
+    cursor: pointer;
+    transition:
+      transform 80ms ease-out,
+      box-shadow 80ms ease-out;
+  }
+  .press:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--color-ink);
+  }
+  .press:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+
+  .font-pixel {
+    font-family: var(--font-pixel);
+    font-weight: 400;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.animate-pop {
+  animation: pop-in 260ms ease-out both;
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.08);
+  }
+  30% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.05);
+  }
+}
+.animate-heartbeat {
+  animation: heartbeat 1.6s ease-in-out infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.cursor-blink {
+  animation: blink 1s steps(1) infinite;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(20, 16, 42, 0.25);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop,
+  .animate-heartbeat,
+  .cursor-blink {
+    animation: none;
+  }
+}
