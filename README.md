@@ -8,7 +8,7 @@ It's funny, a little chaotic, and quietly useful: every chat is fictional, but e
 
 ## How to play
 
-1. Open today's post and tap **> OPEN MY DMS**.
+1. Open today's post and tap **> PLAY**.
 2. Read each of the 5 chats. They're designed so the scams are _not_ obvious: scammers are just as funny and flirty as the genuine people. Look for the small tells.
 3. For each chat, make your **final call**: **SCAM** or **LOVE**. You can go back to the inbox and change your mind until you reveal.
 4. Tap **> REVEAL THE SCAMMERS** to see your score, which chats you got right, the giveaway in each one, and what percentage of other players got it right.

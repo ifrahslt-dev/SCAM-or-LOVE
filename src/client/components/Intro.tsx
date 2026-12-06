@@ -41,7 +41,7 @@ export const Intro = ({ day, isToday, streak, resuming, onStart }: Props) => (
       onClick={onStart}
       className="box box-lg press mt-6 w-full max-w-sm h-14 bg-lime font-pixel text-[30px]"
     >
-      {resuming ? '> BACK TO MY DMS' : '> OPEN MY DMS'}
+      {resuming ? '> PLAY' : '> PLAY'}
     </button>
     <p className="text-xs text-muted mt-3 max-w-xs">
       150 pts for every right call. Every chat is fictional; every trick is

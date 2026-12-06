@@ -85,7 +85,7 @@ export const Splash = () => {
           onClick={(e) => requestExpandedMode(e.nativeEvent, 'game')}
           className="box box-lg press mt-4 px-7 h-14 bg-lime font-pixel text-[30px]"
         >
-          {played ? `> MY SCORE: ${info?.score ?? 0}` : '> OPEN MY DMS'}
+          {played ? `> MY SCORE: ${info?.score ?? 0}` : '> PLAY'}
         </button>
 
         <div className="mt-3 text-xs font-semibold text-muted h-4">
